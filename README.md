@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi , I'm Mohammad Shahbaz
 
-<!--
-**Shahbaz786929/Shahbaz786929** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me
+Aspiring Java Full Stack Developer with hands-on experience in building scalable web applications using Spring Boot and Thymeleaf. Strong foundation in Core Java, OOPs, and Data Structures, with a focus on writing clean and maintainable code.
 
-Here are some ideas to get you started:
+-  B.Tech Graduate  
+-  Java Full Stack Developer (JSpiders)  
+-  Currently learning Spring Boot, Spring Security & DSA  
+-  Passionate about Backend Development and Problem Solving  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Tech Stack
+
+###  Languages
+- Java
+
+###  Backend
+- Core Java
+- Spring Boot  
+- Spring Security
+- Hibernate 
+- JDBC
+- Servlet
+
+###  Frontend
+- HTML  
+- CSS  
+- Tailwind CSS  
+- Thymeleaf  
+
+###  Database
+- MySQL
+
+###  Tools
+- Git  
+- GitHub  
+- Maven  
+
+---
+
+##  Projects
+
+###  Smart Contact Manager
+- Secure full-stack contact management system  
+- Features: Authentication, CRUD, Contact Grouping, Search  
+- Tech: Spring Boot, Thymeleaf, MySQL  
+
+ https://github.com/Shahbaz786929/smart-contact-manager
+
+---
+
+##  GitHub Stats
+
+![Shahbaz's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shahbaz786929&show_icons=true&theme=radical)
+
+---
+
+##  Connect with Me
+
+-  LinkedIn: www.linkedin.com/in/mohammad-shahbaz-a94714316 
+-  GitHub: https://github.com/Shahbaz786929  
+
+---
+
+##  Fun Fact
+I love solving problems and building real-world applications 
